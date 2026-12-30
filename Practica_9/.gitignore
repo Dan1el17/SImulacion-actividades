@@ -1,0 +1,12 @@
+# Python: entornos y archivos temporales
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Resultados generados por las simulaciones
+Python/resultados/
+
+# Java: clases compiladas y salida de compilacion
+*.class
+Java/out/
